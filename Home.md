@@ -1,6 +1,6 @@
 Welcome to the emoji-cheat-sheet.com wiki!
 
-Variation with Gimp
+Cat Emojis Variation with Gimp
 
 -hair-tone-1
 ------------
